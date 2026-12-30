@@ -2,21 +2,21 @@
  "entityType": "workflow",
  "data": {
   "createdAt": "2026-12-30T10:50:19.485Z",
-  "updatedAt": "2026-12-30T10:50:59.229078Z",
+  "updatedAt": "2026-12-30T10:53:21.797742Z",
   "isDeleted": false,
-  "testedAt": "2026-12-30T10:50:54.172Z",
-  "publishedAt": "2026-12-30T10:50:59.224Z",
+  "testedAt": "2026-12-30T10:53:16.778Z",
+  "publishedAt": "2026-12-30T10:53:21.783Z",
   "entityId": "0ac70276-f4d6-4067-ae64-b4251073e566",
-  "version": "0.20",
+  "version": "0.40",
   "name": "wfChild",
-  "commitId": "commit-96227c66-232f-480e-a513-f080e305c7fd",
+  "commitId": "commit-25908232-6db8-49fd-a2e2-fb0448ff04be",
   "status": "published",
   "lastVersion": "draft",
   "isLive": true,
   "commitInfo": {
-   "title": "Forked from 0.10",
-   "description": "v2",
-   "timeStamp": "2026-12-30T10:50:59.223Z"
+   "title": "Forked from 0.30",
+   "description": "v4",
+   "timeStamp": "2026-12-30T10:53:21.782Z"
   },
   "startNode": "n_KQMq5h",
   "description": "",
@@ -123,8 +123,8 @@
     "data": {
      "input": {
       "key_0": {
- "value": "v2",
- "executedValue": "v2",
+ "value": "v4",
+ "executedValue": "v4",
  "name": "key_0",
  "dataType": "string",
  "source": "",
@@ -145,7 +145,7 @@
      "executedValue": {
       "error": "",
       "output": {
- "key_0": "v2"
+ "key_0": "v4"
 }
      },
      "settings": {
@@ -173,7 +173,7 @@
      "blockName": "response",
      "mcpServers": null,
      "branches": null,
-     "testedAt": "2026-12-30T10:50:54.172Z"
+     "testedAt": "2026-12-30T10:53:16.778Z"
     },
     "draggable": false
    },
